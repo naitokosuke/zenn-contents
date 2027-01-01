@@ -24,7 +24,7 @@
     "textlint-filter-rule-node-types": "^1.1.0",
     "textlint-rule-no-dropping-the-ra": "^3.0.1",
     "textlint-rule-preset-ai-writing": "^1.1.0",
-    "textlint-rule-preset-ja-spacing": "^2.4.3",
+    "textlint-rule-preset-ja-spacing": "^3.1.0",
     "textlint-rule-preset-ja-technical-writing": "^12.1.0",
     "typescript": "^5.9.3",
     "zenn-cli": "^0.5.20"
